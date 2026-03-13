@@ -1,0 +1,116 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+/* Background */
+body{
+min-height:100vh;
+background:linear-gradient(135deg,#6a85ff,#b06ab3);
+padding:40px;
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+/* Headings */
+h1,h2{
+color:white;
+margin-bottom:25px;
+letter-spacing:1px;
+}
+
+/* Table container feel */
+table{
+width:85%;
+max-width:900px;
+border-collapse:collapse;
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* Table header */
+th{
+background:#4f46e5;
+color:white;
+padding:14px;
+font-weight:500;
+text-transform:uppercase;
+font-size:14px;
+}
+
+/* Table cells */
+td{
+padding:12px;
+text-align:center;
+border-bottom:1px solid #eee;
+}
+
+/* Row hover */
+tr:hover{
+background:#f4f6ff;
+transition:0.2s;
+}
+
+/* Forms */
+form{
+margin:15px;
+}
+
+/* Inputs */
+input,textarea{
+width:260px;
+padding:10px;
+margin:8px;
+border-radius:8px;
+border:1px solid #ddd;
+outline:none;
+transition:0.3s;
+}
+
+input:focus,textarea:focus{
+border-color:#4f46e5;
+box-shadow:0 0 6px rgba(79,70,229,0.3);
+}
+
+/* Buttons */
+button{
+background:#4f46e5;
+color:white;
+border:none;
+padding:8px 16px;
+border-radius:6px;
+cursor:pointer;
+font-size:14px;
+transition:0.3s;
+}
+
+button:hover{
+background:#3730a3;
+transform:scale(1.05);
+}
+
+/* Delete link */
+a{
+color:#ef4444;
+font-weight:500;
+text-decoration:none;
+}
+
+a:hover{
+text-decoration:underline;
+}
+
+/* Center form pages */
+body form{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
